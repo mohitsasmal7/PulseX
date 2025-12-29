@@ -13,7 +13,7 @@ class ChatScreen extends StatefulWidget {
 }
 
 class _ChatScreenState extends State<ChatScreen> {
-  static const String _apiKey = 'AIzaSyAlueVa3JQW21zpPaJGJoLnBKirepeLlS8';
+  static const String _apiKey = '';
 
   late final GenerativeModel _model;
   late final ChatSession _chatSession;
