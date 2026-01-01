@@ -29,5 +29,12 @@
 
 **State Management:** Provider
 
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a75f42f3-15bc-44ec-a99d-2dd142eaee6e" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/e424762f-e77e-4bb3-8438-0d34a1692bf3" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7ec3d765-f222-46d8-b227-79bc2995f72c" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/f0c59472-f259-4b9d-b5e7-10efc53f2a15" />
+
+
+
 
 
